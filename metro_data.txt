@@ -1,0 +1,79 @@
+# Line, StationNo, Station, NextStation, TravelTime(min), Interchange, Fare(Rs)
+
+Blue    ,  1   ,  Dwarka Sector 21         ,  Dwarka Sector 8              ,  2  ,  Dwarka Sector 21-Orange , 1
+Blue    ,  2   ,  Dwarka Sector 8          ,  Dwarka Sector 9              ,  2  ,  No , 1
+Blue    ,  3   ,  Dwarka Sector 9          ,  Dwarka Sector 10             ,  2  ,  No , 1
+Blue    ,  4   ,  Dwarka Sector 10         ,  Dwarka Sector 11             ,  2  ,  No , 1
+Blue    ,  5   ,  Dwarka Sector 11         ,  Dwarka Sector 12             ,  2  ,  No , 1
+Blue    ,  6   ,  Dwarka Sector 12         ,  Dwarka Sector 13             ,  2  ,  No , 1
+Blue    ,  7   ,  Dwarka Sector 13         ,  Dwarka Sector 14             ,  2  ,  No , 1
+Blue    ,  8   ,  Dwarka Sector 14         ,  Dwarka                       ,  3  ,  No , 1
+Blue    ,  9   ,  Dwarka                   ,  Dwarka Mor                   ,  2  ,  Dwarka-Orange-Grey , 1
+Blue    ,  10  ,  Dwarka Mor               ,  Nawada                       ,  3  ,  No , 1
+Blue    ,  11  ,  Nawada                   ,  Uttam Nagar West             ,  3  ,  No , 1
+Blue    ,  12  ,  Uttam Nagar West         ,  Uttam Nagar East             ,  2  ,  No , 1
+Blue    ,  13  ,  Uttam Nagar East         ,  Janakpuri West               ,  3  ,  No , 1
+Blue    ,  14  ,  Janakpuri West           ,  Janakpuri East               ,  3  ,  Janakpuri West-Magenta , 1
+Blue    ,  15  ,  Janakpuri East           ,  Tilak Nagar                  ,  3  ,  No , 1
+Blue    ,  16  ,  Tilak Nagar              ,  Subhash Nagar                ,  2  ,  No , 1
+Blue    ,  17  ,  Subhash Nagar            ,  Tagore Garden                ,  3  ,  No , 1
+Blue    ,  18  ,  Tagore Garden            ,  Rajouri Garden               ,  2  ,  No , 1
+Blue    ,  19  ,  Rajouri Garden           ,  Ramesh Nagar                 ,  3  ,  Rajouri Garden-Pink , 1
+Blue    ,  20  ,  Ramesh Nagar             ,  Moti Nagar                   ,  2  ,  No , 1
+Blue    ,  21  ,  Moti Nagar               ,  Kirti Nagar                  ,  3  ,  No , 1
+Blue    ,  22  ,  Kirti Nagar              ,  Shadipur                     ,  2  ,  Kirti Nagar-Green , 1
+Blue    ,  23  ,  Shadipur                 ,  Patel Nagar                  ,  3  ,  No , 1
+Blue    ,  24  ,  Patel Nagar              ,  Rajendra Place               ,  2  ,  No , 1
+Blue    ,  25  ,  Rajendra Place           ,  Karol Bagh                   ,  3  ,  No , 1
+Blue    ,  26  ,  Karol Bagh               ,  Jhandewalan                  ,  2  ,  No , 1
+Blue    ,  27  ,  Jhandewalan              ,  RK Ashram Marg               ,  3  ,  No , 1
+Blue    ,  28  ,  RK Ashram Marg           ,  Rajiv Chowk                  ,  2  ,  RK Ashram Marg-Pink , 1
+Blue    ,  29  ,  Rajiv Chowk              ,  Barakhamba Road              ,  2  ,  Rajiv Chowk-Yellow , 1
+Blue    ,  30  ,  Barakhamba Road          ,  Mandi House                  ,  3  ,  No , 1
+Blue    ,  31  ,  Mandi House              ,  Supreme Court                ,  2  ,  Mandi House-Violet , 1
+Blue    ,  32  ,  Supreme Court            ,  Indraprastha                 ,  2  ,  No , 1
+Blue    ,  33  ,  Indraprastha             ,  Yamuna Bank                  ,  3  ,  No , 1
+Blue    ,  34  ,  Yamuna Bank              ,  Akshardham                   ,  3  ,  Yamuna Bank-BlueVaishali , 1
+Blue    ,  35  ,  Akshardham               ,  Mayur Vihar Phase 1          ,  3  ,  No , 1
+Blue    ,  36  ,  Mayur Vihar Phase 1      ,  Mayur Vihar Extension        ,  2  ,  No , 1
+Blue    ,  37  ,  Mayur Vihar Extension    ,  New Ashok Nagar              ,  3  ,  No , 1
+Blue    ,  38  ,  New Ashok Nagar          ,  Noida Sector 15              ,  4  ,  No , 1
+Blue    ,  39  ,  Noida Sector 15          ,  Noida Sector 16              ,  2  ,  No , 1
+Blue    ,  40  ,  Noida Sector 16          ,  Noida Sector 18              ,  3  ,  No , 1
+Blue    ,  41  ,  Noida Sector 18          ,  Noida City Centre            ,  4  ,  No , 1
+Blue    ,  42  ,  Noida City Centre        ,  Botanical Garden             ,  4  ,  No , 1
+Blue    ,  43  ,  Botanical Garden         ,  Golf Course                  ,  3  ,  Botanical Garden-Magenta Janakpuri , 1
+Blue    ,  44  ,  Golf Course              ,  Noida Sector 34              ,  3  ,  No , 1
+Blue    ,  45  ,  Noida Sector 34          ,  Noida Sector 52              ,  3  ,  No , 1
+Blue    ,  46  ,  Noida Sector 52          ,  Noida Sector 61              ,  3  ,  Noida Sector 52-Aqua , 1
+Blue    ,  47  ,  Noida Sector 61          ,  Noida Sector 59              ,  2  ,  No , 1
+Blue    ,  48  ,  Noida Sector 59          ,  Noida Sector 62              ,  3  ,  No , 1
+Blue    ,  49  ,  Noida Sector 62          ,  Noida Electronic City        ,  4  ,  No , 1
+Blue    ,  50  ,  Noida Electronic City    ,  END                          ,  0  ,  No , 1
+
+
+Magenta ,  1   ,  Janakpuri West            ,  Dabri Mor - Janakpuri South  ,  4  ,  Janakpuri West-Blue , 1
+Magenta ,  2   ,  Dabri Mor - Janakpuri South , Dashrath Puri              ,  3  ,  No , 1
+Magenta ,  3   ,  Dashrath Puri             ,  Palam                        ,  3  ,  No , 1
+Magenta ,  4   ,  Palam                     ,  Sadar Bazar Cantonment       ,  4  ,  No , 1
+Magenta ,  5   ,  Sadar Bazar Cantonment    ,  Terminal 1 IGI Airport       ,  3  ,  No , 1
+Magenta ,  6   ,  Terminal 1 IGI Airport    ,  Shankar Vihar                ,  3  ,  No , 1
+Magenta ,  7   ,  Shankar Vihar             ,  Vasant Vihar                 ,  4  ,  No , 1
+Magenta ,  8   ,  Vasant Vihar              ,  munirka                      ,  3  ,  No , 1
+Magenta ,  9   ,  munirka                   ,  RK Puram                     ,  3  ,  No , 1
+Magenta ,  10  ,  RK Puram                  ,  IIT Delhi                    ,  3  ,  No , 1
+Magenta ,  11  ,  IIT                       ,  Hauz Khas                    ,  4  ,  No , 1
+Magenta ,  12  ,  Hauz Khas                 ,  Panchsheel Park              ,  3  ,  Hauz Khas-Yellow , 1
+Magenta ,  13  ,  Panchsheel Park           ,  Chirag Delhi                 ,  3  ,  No , 1
+Magenta ,  14  ,  Chirag Delhi              ,  Greater Kailash              ,  2  ,  No , 1
+Magenta ,  15  ,  Greater Kailash           ,  Nehru Enclave                ,  3  ,  No , 1
+Magenta ,  16  ,  Nehru Enclave             ,  Kalkaji Mandir               ,  3  ,  No , 1
+Magenta ,  17  ,  Kalkaji Mandir            ,  Okhla NSIC                   ,  4  ,  Kalkaji Mandir-Violet , 1
+Magenta ,  18  ,  Okhla NSIC                ,  Sukhdev Vihar                ,  3  ,  No , 1
+Magenta ,  19  ,  Sukhdev Vihar             ,  Jamia Millia Islamia         ,  3  ,  No , 1
+Magenta ,  20  ,  Jamia Millia Islamia      ,  Okhla Vihar                  ,  3  ,  No , 1
+Magenta ,  21  ,  Okhla Vihar               ,  Jasola Vihar Shaheen Bagh    ,  3  ,  No , 1
+Magenta ,  22  ,  Jasola Vihar Shaheen Bagh ,  Kalindi Kunj                 ,  3  ,  No , 1
+Magenta ,  23  ,  Kalindi Kunj              ,  Okhla Bird Sanctuary         ,  4  ,  No , 1
+Magenta ,  24  ,  Okhla Bird Sanctuary      ,  Botanical Garden             ,  4  ,  No , 1
+Magenta ,  25  ,  Botanical Garden          ,  END                           ,  0  ,  Botanical Garden-Blue , 1
